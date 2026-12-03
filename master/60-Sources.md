@@ -1,24 +1,28 @@
 ---
-document_id: "university_library_and_information_science_de:sources"
-series_id: "university_library_and_information_science_de:_index"
-series_part: 34
-document_version: "1.0.6"
-created: "2026-11-29"
-updated: "2026-11-30"
-title: "Quellenverzeichnis"
-author: "Stephan Kühn"
-document_type: "Quellenverzeichnis"
-project_name: "Learning Courses"
-course: "Bibliotheks- und Informationswissenschaft"
-language: "de"
-group: "Quellenverzeichnis"
-study_level: "Bachelor-Grundlagen"
-study_role: "Quellen"
-categories: ["Bildung/Lernkurse", "Hochschule/Bibliotheks- und Informationswissenschaft"]
-keywords: ["Bibliotheks- und Informationswissenschaft", "Quellenverzeichnis"]
-website: "https://monowlith.com"
-github: "https://github.com/monowlith-com/learning-courses-university-library-and-information-science-de"
-license: "CC BY-NC-SA 4.0 International"
+document_id: university_library_and_information_science_de:sources
+series_id: university_library_and_information_science_de:_index
+series_part: 37
+document_version: 1.0.7
+created: '2026-11-29'
+updated: '2026-12-03'
+title: Quellenverzeichnis
+author: Stephan Kühn
+document_type: Quellenverzeichnis
+project_name: Learning Courses
+course: Bibliotheks- und Informationswissenschaft
+language: de
+group: Quellenverzeichnis
+study_level: Bachelor-Grundlagen
+study_role: Quellen
+categories:
+- Bildung/Lernkurse
+- Hochschule/Bibliotheks- und Informationswissenschaft
+keywords:
+- Bibliotheks- und Informationswissenschaft
+- Quellenverzeichnis
+website: https://monowlith.com
+github: https://github.com/monowlith-com/learning-courses-university-library-and-information-science-de
+license: CC BY-NC-SA 4.0 International
 ---
 
 # Quellenverzeichnis {#sources}
@@ -110,3 +114,10 @@ Hochschuldokumente belegen die curriculare Ausrichtung; sie sind keine Einzelbel
 
 - [Microsoft Learn – Understand star schema](https://learn.microsoft.com/power-bi/guidance/star-schema) · Dimensionen, Fakten und Granularität; eigenes SQL-Labor · Verwendung: [M13-L01](30-M13-L01.md) · Zuletzt abgerufen: 2026-11-30
 
+- [Library of Congress – MARC 21 Holdings: 852 Location](https://www.loc.gov/marc/holdings/hd852.html) · Felddefinition und Unterfelder $a, $b, $h, $t, $z; Standortmodell · Verwendung: [M16-L1](30-M16-L01.md) · Zuletzt abgerufen: 2026-12-03
+- [Library of Congress – MARC 21 Holdings: 866 Textual Holdings](https://www.loc.gov/marc/holdings/hd866.html) · Felddefinition; textuelle Bestandsangaben · Verwendung: [M16-L1](30-M16-L01.md) · Zuletzt abgerufen: 2026-12-03
+- [Library of Congress – MARC 21 Holdings: 866–868 General Information](https://www.loc.gov/marc/holdings/hd866868.html) · Indikatoren und Unterfelder, nicht standardisierte Notation · Verwendung: [M16-L1](30-M16-L01.md) · Zuletzt abgerufen: 2026-12-03
+- [Library of Congress – Risk Management](https://www.loc.gov/preservation/emergprep/insurancemain.html) · Risikobewertung für Sammlungen · Verwendung: [M16-L2](30-M16-L02.md) · Zuletzt abgerufen: 2026-12-03
+- [Library of Congress – Preparedness](https://www.loc.gov/preservation/emergprep/plan/index.html) · Notfallvorbereitung und Zuständigkeiten · Verwendung: [M16-L2](30-M16-L02.md) · Zuletzt abgerufen: 2026-12-03
+- [Library of Congress – Response and Recovery](https://www.loc.gov/preservation/emergprep/recovery.html) · Sicherheitsvorrang und Wiederherstellung · Verwendung: [M16-L2](30-M16-L02.md) · Zuletzt abgerufen: 2026-12-03
+- [Kunze et al. – RFC 8493: The BagIt File Packaging Format (V1.0)](https://datatracker.ietf.org/doc/html/rfc8493) · §§ 2.1, 2.2, 3, 5; Paketstruktur, Manifest, Vollständigkeit und Integrität · Verwendung: [M16-L3](30-M16-L03.md) · Zuletzt abgerufen: 2026-12-03

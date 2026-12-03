@@ -1,24 +1,28 @@
 ---
-document_id: "university_library_and_information_science_de:study-path"
-series_id: "university_library_and_information_science_de:_index"
-series_part: 33
-document_version: "1.0.6"
-created: "2026-11-29"
-updated: "2026-11-30"
-title: "Studienweg"
-author: "Stephan Kühn"
-document_type: "Studienweg"
-project_name: "Learning Courses"
-course: "Bibliotheks- und Informationswissenschaft"
-language: "de"
-group: "Studienweg"
-study_level: "Bachelor-Grundlagen"
-study_role: "Orientierung"
-categories: ["Bildung/Lernkurse", "Hochschule/Bibliotheks- und Informationswissenschaft"]
-keywords: ["Bibliotheks- und Informationswissenschaft", "Studienweg"]
-website: "https://monowlith.com"
-github: "https://github.com/monowlith-com/learning-courses-university-library-and-information-science-de"
-license: "CC BY-NC-SA 4.0 International"
+document_id: university_library_and_information_science_de:study-path
+series_id: university_library_and_information_science_de:_index
+series_part: 36
+document_version: 1.0.7
+created: '2026-11-29'
+updated: '2026-12-03'
+title: Studienweg
+author: Stephan Kühn
+document_type: Studienweg
+project_name: Learning Courses
+course: Bibliotheks- und Informationswissenschaft
+language: de
+group: Studienweg
+study_level: Bachelor-Grundlagen
+study_role: Orientierung
+categories:
+- Bildung/Lernkurse
+- Hochschule/Bibliotheks- und Informationswissenschaft
+keywords:
+- Bibliotheks- und Informationswissenschaft
+- Studienweg
+website: https://monowlith.com
+github: https://github.com/monowlith-com/learning-courses-university-library-and-information-science-de
+license: CC BY-NC-SA 4.0 International
 ---
 
 # Studienweg {#study-path}
@@ -56,6 +60,10 @@ Prüfen Sie außerdem [das SHACL-Anwendungsprofil](30-M04-L02.md), [die linguist
 **Methodische Prüfstrecke:** Führen Sie das [Transaktionslabor](30-M04-L01.md) aus, bearbeiten Sie den [gepaarten t-Test](30-M11-L02.md) und vergleichen Sie zwei Initialisierungen im [k-Means-Labor](30-M13-L01.md). Dokumentieren Sie jeweils Annahmen, Rechenweg, Ausgabe und Grenzen.
 
 **Datenintegration und Analyse:** Bearbeiten Sie das [XML-ETL-Labor](30-M04-L01.md) vor dem [Warehouse-/OLAP-Labor](30-M13-L01.md). Stimmen Sie Eingabe- und Ausgabezahlen ab, prüfen Sie die Granularität und erläutern Sie fehlende Beobachtungen.
+
+- [M16 – Vertiefende Bestands- und Erhaltungspraxis](30-M16-L01.md)
+
+**Wahlprofil Bestand und Erhaltung:** M16-L1/L2 vertiefen Bachelor-Anwendungen; M16-L3 überträgt M7/M11/M12 auf ein ausführbares Übernahmelabor. Bearbeiten Sie das Modul vor dem M15-Projekt, wenn Sie ein Thema aus der Bestandserhaltung wählen. Prüfen Sie für die Bachelor–Master-Brücke Datenmodell, Dateihandhabung, Prüfsummen, Dokumentation und Rechte; wiederholen Sie bei Bedarf M4, M7 und M11. Betreute Restaurierung und reale Notfallübungen gehören nicht zum Selbststudium.
 
 ## Abschlusskriterien {#S3}
 

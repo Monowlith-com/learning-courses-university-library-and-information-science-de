@@ -1,31 +1,35 @@
 ---
-document_id: "university_library_and_information_science_de:_index"
-series_id: "university_library_and_information_science_de:_index"
+document_id: university_library_and_information_science_de:_index
+series_id: university_library_and_information_science_de:_index
 series_part: 2
-document_version: "1.0.0"
-created: "2026-11-29"
-updated: "2026-11-29"
-title: "Kursübersicht – Bibliotheks- und Informationswissenschaft"
-author: "Stephan Kühn"
-document_type: "Begleitmaterial"
-project_name: "Learning Courses"
-course: "Bibliotheks- und Informationswissenschaft"
-language: "de"
-group: "Begleitmaterial"
-study_level: "Bachelor-Grundlagen"
-study_role: "Kern/Grundlagen"
-categories: ["Bildung/Lernkurse", "Hochschule/Bibliotheks- und Informationswissenschaft"]
-keywords: ["Bibliotheks- und Informationswissenschaft", "Kursübersicht – Bibliotheks- und Informationswissenschaft"]
-website: "https://monowlith.com"
-github: "https://github.com/monowlith-com/learning-courses-university-library-and-information-science-de"
-license: "CC BY-NC-SA 4.0 International"
+document_version: 1.0.1
+created: '2026-11-29'
+updated: '2026-12-03'
+title: Kursübersicht – Bibliotheks- und Informationswissenschaft
+author: Stephan Kühn
+document_type: Begleitmaterial
+project_name: Learning Courses
+course: Bibliotheks- und Informationswissenschaft
+language: de
+group: Begleitmaterial
+study_level: Bachelor-Grundlagen
+study_role: Kern/Grundlagen
+categories:
+- Bildung/Lernkurse
+- Hochschule/Bibliotheks- und Informationswissenschaft
+keywords:
+- Bibliotheks- und Informationswissenschaft
+- Kursübersicht – Bibliotheks- und Informationswissenschaft
+website: https://monowlith.com
+github: https://github.com/monowlith-com/learning-courses-university-library-and-information-science-de
+license: CC BY-NC-SA 4.0 International
 ---
 
 # Kursübersicht – Bibliotheks- und Informationswissenschaft {#kurseinstieg}
 
 ## Zielgruppe und Ziele {#S1}
 
-Universitäres Selbststudium für Interessierte mit Schulabschlusskenntnissen, grundlegender Lesekompetenz, elementarer Mathematik und sicherer Computernutzung. Ziel ist, Informationsdienste zu analysieren, Ressourcen zu erschließen, Suchsysteme zu beurteilen und ein eigenes Forschungsprojekt zu planen. Der vorliegende Kurs umfasst 15 Module und 30 Lektionen; er vergibt keinen Abschluss und keine ECTS.
+Universitäres Selbststudium für Interessierte mit Schulabschlusskenntnissen, grundlegender Lesekompetenz, elementarer Mathematik und sicherer Computernutzung. Ziel ist, Informationsdienste zu analysieren, Ressourcen zu erschließen, Suchsysteme zu beurteilen und ein eigenes Forschungsprojekt zu planen. Der vorliegende Kurs umfasst 16 Module und 33 Lektionen; er vergibt keinen Abschluss und keine ECTS.
 
 ## Module und Lektionen {#S2}
 
@@ -134,6 +138,14 @@ Universitäres Selbststudium für Interessierte mit Schulabschlusskenntnissen, g
 - [M15-L1 – Praxisprojekt: einen kleinen Informationsdienst evaluieren](30-M15-L01.md) · Planen und dokumentieren Sie ein integriertes Projekt mit überprüfbaren Ergebnissen.
 - [M15-L2 – Abschlussforschung, Bericht und Verteidigung](30-M15-L02.md) · Entwerfen Sie eine eigenständige Forschungsarbeit mit transparentem Nachweis.
 
+### M16 – Vertiefende Bestands- und Erhaltungspraxis
+
+**Bachelor-Aufbau / Master-Vertiefung**
+
+- [M16-L1 – Bestandsdaten, Exemplare und Zeitschriftenlücken](30-M16-L01.md) · Ermitteln Sie Verfügbarkeit aus bibliografischen, Bestands- und Exemplardaten, und modellieren Sie Lücken ohne falsche Vollständigkeitsangaben.
+- [M16-L2 – Physische Bestandserhaltung und Notfallplanung](30-M16-L02.md) · Priorisieren Sie Sammlungsrisiken und erstellen Sie einen überprüfbaren Notfallplan für eine Bibliothek.
+- [M16-L3 – BagIt-Übernahmepakete und reproduzierbare Integritätsprüfung](30-M16-L03.md) · Erzeugen und prüfen Sie ein minimales BagIt-Paket und trennen Sie Vollständigkeit, Byteintegrität und Authentizität.
+
 ## Lernweg {#S3}
 
-M1–M10 bilden den Grundlagen- und Anwendungsweg; M11 verbindet Daten- und Forschungsmethoden mit M12–M15. Vertiefungsprofile: digitale Wissenschaft (M7/M12/M14), Suchsysteme (M4–M6/M13), Organisation und Teilhabe (M2/M9/M10). M15 integriert alle Profile. Siehe [Studienweg](50-Study-Path.md) und [Quellenverzeichnis](60-Sources.md).
+M1–M10 bilden den Grundlagen- und Anwendungsweg; M11 verbindet Daten- und Forschungsmethoden mit M12–M15. Vertiefungsprofile: digitale Wissenschaft (M7/M12/M14), Suchsysteme (M4–M6/M13), Organisation und Teilhabe (M2/M9/M10). M15 integriert alle Profile. M16 erweitert die Bestands- und Erhaltungspraxis als Wahlprofil; bearbeiten Sie L1/L2 nach M3/M7/M10 und L3 nach M11/M12. Siehe [Studienweg](50-Study-Path.md) und [Quellenverzeichnis](60-Sources.md).
