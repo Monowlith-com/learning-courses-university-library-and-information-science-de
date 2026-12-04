@@ -2,9 +2,9 @@
 document_id: university_library_and_information_science_de:_index
 series_id: university_library_and_information_science_de:_index
 series_part: 2
-document_version: 1.0.1
+document_version: "1.0.2"
 created: '2026-11-29'
-updated: '2026-12-03'
+updated: "2026-12-04"
 title: Kursübersicht – Bibliotheks- und Informationswissenschaft
 author: Stephan Kühn
 document_type: Begleitmaterial
@@ -29,7 +29,7 @@ license: CC BY-NC-SA 4.0 International
 
 ## Zielgruppe und Ziele {#S1}
 
-Universitäres Selbststudium für Interessierte mit Schulabschlusskenntnissen, grundlegender Lesekompetenz, elementarer Mathematik und sicherer Computernutzung. Ziel ist, Informationsdienste zu analysieren, Ressourcen zu erschließen, Suchsysteme zu beurteilen und ein eigenes Forschungsprojekt zu planen. Der vorliegende Kurs umfasst 16 Module und 33 Lektionen; er vergibt keinen Abschluss und keine ECTS.
+Universitäres Selbststudium für Interessierte mit Schulabschlusskenntnissen, grundlegender Lesekompetenz, elementarer Mathematik und sicherer Computernutzung. Ziel ist, Informationsdienste zu analysieren, Ressourcen zu erschließen, Suchsysteme zu beurteilen und ein eigenes Forschungsprojekt zu planen. Der vorliegende Kurs umfasst 19 Module und 42 Lektionen; er vergibt keinen Abschluss und keine ECTS.
 
 ## Module und Lektionen {#S2}
 
@@ -145,6 +145,30 @@ Universitäres Selbststudium für Interessierte mit Schulabschlusskenntnissen, g
 - [M16-L1 – Bestandsdaten, Exemplare und Zeitschriftenlücken](30-M16-L01.md) · Ermitteln Sie Verfügbarkeit aus bibliografischen, Bestands- und Exemplardaten, und modellieren Sie Lücken ohne falsche Vollständigkeitsangaben.
 - [M16-L2 – Physische Bestandserhaltung und Notfallplanung](30-M16-L02.md) · Priorisieren Sie Sammlungsrisiken und erstellen Sie einen überprüfbaren Notfallplan für eine Bibliothek.
 - [M16-L3 – BagIt-Übernahmepakete und reproduzierbare Integritätsprüfung](30-M16-L03.md) · Erzeugen und prüfen Sie ein minimales BagIt-Paket und trennen Sie Vollständigkeit, Byteintegrität und Authentizität.
+
+### M17 – Informationsdidaktik
+
+**Niveau:** Bachelor · Wahlpflicht
+
+- [M17-L1 – Lernzielanalyse](30-M17-L01.md)
+- [M17-L2 – Didaktische Gestaltung](30-M17-L02.md)
+- [M17-L3 – Evaluation von Schulungen](30-M17-L03.md)
+
+### M18 – Informationsgesellschaft
+
+**Niveau:** Bachelor · Wahlpflicht
+
+- [M18-L1 – Informationsungleichheit](30-M18-L01.md)
+- [M18-L2 – Informationspolitik](30-M18-L02.md)
+- [M18-L3 – Digitale Öffentlichkeit](30-M18-L03.md)
+
+### M19 – Informationswirtschaft
+
+**Niveau:** Master · Wahlpflicht
+
+- [M19-L1 – Marktstrukturen](30-M19-L01.md)
+- [M19-L2 – Lizenzökonomie](30-M19-L02.md)
+- [M19-L3 – Wirtschaftlichkeitsanalyse](30-M19-L03.md)
 
 ## Lernweg {#S3}
 

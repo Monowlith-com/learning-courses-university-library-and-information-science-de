@@ -1,10 +1,10 @@
 ---
 document_id: university_library_and_information_science_de:sources
 series_id: university_library_and_information_science_de:_index
-series_part: 37
-document_version: 1.0.7
+series_part: 46
+document_version: "1.0.8"
 created: '2026-11-29'
-updated: '2026-12-03'
+updated: "2026-12-04"
 title: Quellenverzeichnis
 author: Stephan Kühn
 document_type: Quellenverzeichnis
@@ -98,7 +98,7 @@ Hochschuldokumente belegen die curriculare Ausrichtung; sie sind keine Einzelbel
 
 - [SQLite – EXPLAIN QUERY PLAN](https://www.sqlite.org/eqp.html) · § 1; SCAN/SEARCH und Indexnutzung · Verwendung: [M04-L01](30-M04-L01.md) · Zuletzt abgerufen: 2026-11-30
 
-- [NIST/SEMATECH – Analysis of paired observations](https://www.itl.nist.gov/div898/handbook/prc/section3/prc311.htm) · Gepaarte Differenzen und t-Test; eigene synthetische Mini-Studie · Verwendung: [M11-L02](30-M11-L02.md) · Zuletzt abgerufen: 2026-11-30
+- [NIST/SEMATECH – Analysis of paired observations](https://www.itl.nist.gov/div898/handbook/prc/section3/prc311.htm) · Gepaarte Differenzen und t-Test; eigene synthetische Mini-Studie · Verwendung: [M11-L02](30-M11-L02.md) · Zuletzt abgerufen: 2026-12-04 · Definition gepaarter Vorher-Nachher-Messungen; kein Nachweis kausaler Wirkung · [M17-L03](30-M17-L03.md)
 
 - [scikit-learn – Clustering](https://scikit-learn.org/stable/modules/clustering.html) · § 2.3.2; Zielfunktion, Initialisierung und Grenzen; eigene Mini-Sammlung · Verwendung: [M13-L01](30-M13-L01.md) · Zuletzt abgerufen: 2026-11-30
 
@@ -121,3 +121,31 @@ Hochschuldokumente belegen die curriculare Ausrichtung; sie sind keine Einzelbel
 - [Library of Congress – Preparedness](https://www.loc.gov/preservation/emergprep/plan/index.html) · Notfallvorbereitung und Zuständigkeiten · Verwendung: [M16-L2](30-M16-L02.md) · Zuletzt abgerufen: 2026-12-03
 - [Library of Congress – Response and Recovery](https://www.loc.gov/preservation/emergprep/recovery.html) · Sicherheitsvorrang und Wiederherstellung · Verwendung: [M16-L2](30-M16-L02.md) · Zuletzt abgerufen: 2026-12-03
 - [Kunze et al. – RFC 8493: The BagIt File Packaging Format (V1.0)](https://datatracker.ietf.org/doc/html/rfc8493) · §§ 2.1, 2.2, 3, 5; Paketstruktur, Manifest, Vollständigkeit und Integrität · Verwendung: [M16-L3](30-M16-L03.md) · Zuletzt abgerufen: 2026-12-03
+
+## Curriculare Bezüge der Erweiterung {#S2}
+
+- [Humboldt-Universität zu Berlin – LIS Study Guide: BWP1 Informationsdidaktik](https://ibi.pages.cms.hu-berlin.de/lis-study-guide/guide/studiengaenge/ba/modulbeschreibungen/) · Curriculare Orientierung; Erklärungen und Aufgaben eigenständig erstellt · Zuletzt abgerufen: 2026-12-04 · [M17-L01](30-M17-L01.md), [M17-L02](30-M17-L02.md), [M17-L03](30-M17-L03.md)
+
+- [Humboldt-Universität zu Berlin – LIS Study Guide: BWP3 Information und Gesellschaft](https://ibi.pages.cms.hu-berlin.de/lis-study-guide/guide/studiengaenge/ba/modulbeschreibungen/) · Curriculare Orientierung; Erklärungen und Aufgaben eigenständig erstellt · Zuletzt abgerufen: 2026-12-04 · [M18-L01](30-M18-L01.md), [M18-L02](30-M18-L02.md), [M18-L03](30-M18-L03.md)
+
+- [DAAD – HU Berlin, MA LIS Fernstudium](https://www.daad.de/de/in-deutschland-studieren/hochschulen/alle-studiengaenge/detail/humboldt-universitaet-zu-berlin-bibliotheks-und-informationswissenschaft-w6983/?hec-id=w6983) · Curriculare Orientierung (keine Einzelbelege für alle Fachaussagen); Beispiele und Aufgaben eigenständig erstellt · Zuletzt abgerufen: 2026-12-04 · [M19-L01](30-M19-L01.md), [M19-L02](30-M19-L02.md), [M19-L03](30-M19-L03.md)
+
+## Fachbelege zur Erweiterung {#S3}
+
+- [COUNTER Code of Practice Release 5.1 – 4.4 Item Reports](https://cop5.countermetrics.org/en/5.1/04-reports/04-item-reports.html) · Unterschiedliche Abrufmetriken und Berichtsfilter, keine Aussage über Lizenzrecht · Zuletzt abgerufen: 2026-12-04 · [M19-L02](30-M19-L02.md)
+
+- [Universität Konstanz – Teaching toolbox: Prüfungen konzipieren](https://www.uni-konstanz.de/en/asd/infopool/toolbox-lehre/pruefungen-konzipieren/) · Constructive Alignment: Abstimmung von Lehren, Lernen und Prüfen · Zuletzt abgerufen: 2026-12-04 · Inhaltlich geprüft: 2026-12-04 · [M17-L01](30-M17-L01.md), [M17-L02](30-M17-L02.md)
+
+- [Carnegie Mellon University – Align Assessments, Objectives, Instructional Strategies](https://www.cmu.edu/teaching/assessment/basics/alignment.html) · Abstimmung von Lernzielen, Übungen und Leistungsnachweisen; Aufgabentypen · Zuletzt abgerufen: 2026-12-04 · Inhaltlich geprüft: 2026-12-04 · [M17-L01](30-M17-L01.md), [M17-L02](30-M17-L02.md)
+
+- [ITU – Global Connectivity Report 2025](https://www.itu.int/itu-d/reports/statistics/global-connectivity-report-2025/) · Zugangshürden durch Kosten, Geräte und Kompetenzen; keine Belege für die fiktiven Zahlen · Zuletzt abgerufen: 2026-12-04 · Inhaltlich geprüft: 2026-12-04 · [M18-L01](30-M18-L01.md)
+
+- [UNESCO – Internet Governance Glossary](https://www.unesco.org/en/internet-governance/internet-governance-glossary) · Abschnitte 5.5–5.7: digitale Ungleichheit, politischer Rahmen und Kompetenzaufbau · Zuletzt abgerufen: 2026-12-04 · Inhaltlich geprüft: 2026-12-04 · [M18-L01](30-M18-L01.md), [M18-L02](30-M18-L02.md)
+
+- [UNESCO – Guidelines for the governance of digital platforms](https://www.unesco.org/en/articles/guidelines-governance-digital-platforms?hub=687) · Einführung: Informationsfreiheit und Beteiligung mehrerer Interessengruppen; keine Ranking-Messdaten · Zuletzt abgerufen: 2026-12-04 · Inhaltlich geprüft: 2026-12-04 · [M18-L02](30-M18-L02.md), [M18-L03](30-M18-L03.md)
+
+- [European Union – Regulation (EU) 2022/1925 (Digital Markets Act)](https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1737128367351&uri=CELEX:32022R1925) · Erwägungsgründe 2–3: Skaleneffekte, Netzwerkeffekte und Lock-in bei zentralen Plattformdiensten; keine allgemeine Rechtsanwendung · Zuletzt abgerufen: 2026-12-04 · Inhaltlich geprüft: 2026-12-04 · [M19-L01](30-M19-L01.md)
+
+- [European Commission – Life-cycle costing](https://green-forum.ec.europa.eu/green-business/green-public-procurement/life-cycle-costing_en) · Lebenszykluskosten jenseits des Kaufpreises; Beschaffungskontext · Zuletzt abgerufen: 2026-12-04 · Inhaltlich geprüft: 2026-12-04 · [M19-L03](30-M19-L03.md)
+
+- [OpenStax – Principles of Finance, 9.1 Timing of Cash Flows](https://openstax.org/books/principles-finance/pages/9-1-timing-of-cash-flows) · Abschnitt Present Value: Abzinsung zeitlich verteilter Zahlungen · Zuletzt abgerufen: 2026-12-04 · Inhaltlich geprüft: 2026-12-04 · [M19-L03](30-M19-L03.md)

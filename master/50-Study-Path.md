@@ -1,10 +1,10 @@
 ---
 document_id: university_library_and_information_science_de:study-path
 series_id: university_library_and_information_science_de:_index
-series_part: 36
-document_version: 1.0.7
+series_part: 45
+document_version: "1.0.8"
 created: '2026-11-29'
-updated: '2026-12-03'
+updated: "2026-12-04"
 title: Studienweg
 author: Stephan Kühn
 document_type: Studienweg
@@ -68,3 +68,11 @@ Prüfen Sie außerdem [das SHACL-Anwendungsprofil](30-M04-L02.md), [die linguist
 ## Abschlusskriterien {#S3}
 
 Erklären Sie Fachbegriffe ohne Vorlage, rechnen Sie Beispiele eigenständig nach, prüfen Sie Quellen und dokumentieren Sie das Abschlussprojekt mit Daten, Suchaufgaben, Testbericht und Reflexion. [Kursübersicht](20-Overview.md) · [Quellen](60-Sources.md).
+
+## Erweiterte Wahl- und Brückenprofile {#S4}
+
+M17 nach M2/M6, M18 nach M9, M19 nach M10/M11; Wahlprofile können in das Forschungsprojekt M15 einfließen.
+
+- [M17 – Informationsdidaktik](30-M17-L01.md) · Bachelor · Wahlpflicht
+- [M18 – Informationsgesellschaft](30-M18-L01.md) · Bachelor · Wahlpflicht
+- [M19 – Informationswirtschaft](30-M19-L01.md) · Master · Wahlpflicht
